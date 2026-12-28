@@ -4,7 +4,7 @@
 
 Turns a Strava data export into an animated wrapped, with music, a quiz and a trading card based on training style. It is created with an AI agent or a chatbot that supports skills, and opens on a phone or a computer. This project is not affiliated with any of the brands that may be mentioned.
 
-The wrapped itself is in Spanish only.
+The wrapped itself is in Spanish only. Working on the english version...
 
 <p align="center">
   <img src="docs/anim-1.webp" width="32%" alt="Cover and receipt with the year's totals">
